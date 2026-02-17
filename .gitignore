@@ -1,0 +1,22 @@
+# الملفات السرية
+.env
+.env.*
+
+# مجلدات Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+env/
+ENV/
+
+# مجلدات المشروع
+downloads/
+*.log
+*.pid
+*.sqlite3
+
+# ملفات النظام
+.DS_Store
+Thumbs.db
